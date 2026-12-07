@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Marktive</string>
+    <string name="nav_camera">Kamera</string>
+    <string name="nav_gallery">Galeri</string>
+    <string name="nav_projects">Proyek</string>
+    <string name="nav_settings">Pengaturan</string>
+
+    <string name="gps_searching">Mencari GPS</string>
+    <string name="gps_denied">Izin GPS Ditolak</string>
+    <string name="gps_disabled">GPS Nonaktif</string>
+    <string name="gps_unavailable">GPS Tidak Tersedia</string>
+    <string name="refresh_location">Perbarui Lokasi</string>
+
+    <string name="cd_flash">Mode flash</string>
+    <string name="cd_grid">Grid kamera</string>
+    <string name="cd_timer">Timer shutter</string>
+    <string name="cd_minimap">Tampilkan peta mini</string>
+    <string name="cd_switch_camera">Ganti kamera</string>
+
+    <string name="camera_permission_needed">Izin kamera diperlukan untuk mengambil foto dengan penanda waktu.</string>
+    <string name="grant_permissions">Berikan Izin</string>
+    <string name="edit_watermark">Edit Watermark</string>
+    <string name="import_photo">Impor Foto</string>
+    <string name="import_photo_title">Impor dan Beri Watermark</string>
+    <string name="import_photo_notice">File asli tetap dipertahankan. Hasil watermark disimpan sebagai file baru berlabel Foto Impor.</string>
+    <string name="apply_watermark">Terapkan Watermark</string>
+
+    <string name="watermark_editor">Editor Watermark</string>
+    <string name="drag_watermark_hint">Geser kotak watermark di atas untuk mengatur posisinya.</string>
+    <string name="template_name">Nama Template</string>
+    <string name="organization_name">Instansi / Organisasi</string>
+    <string name="activity_title">Judul Kegiatan</string>
+    <string name="officer_name">Nama Petugas</string>
+    <string name="notes">Catatan</string>
+    <string name="upload_logo">Unggah Logo PNG</string>
+    <string name="remove_logo">Hapus Logo</string>
+    <string name="duplicate_template">Duplikasi Template</string>
+    <string name="reset_default">Reset Default</string>
+    <string name="save_and_apply">Simpan dan Terapkan</string>
+
+    <string name="search_photos_hint">Cari kegiatan, alamat, catatan, atau nama file</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_captured">Kamera</string>
+    <string name="filter_imported">Impor</string>
+    <string name="clear_selection">Bersihkan pilihan</string>
+    <string name="export_pdf">Ekspor PDF</string>
+    <string name="export_csv">Ekspor CSV</string>
+    <string name="export_zip">Ekspor ZIP</string>
+    <string name="toggle_view">Ubah tampilan grid atau daftar</string>
+    <string name="gallery_empty_title">Belum ada foto dokumentasi</string>
+    <string name="gallery_empty_desc">Ambil foto di tab Kamera atau impor foto dari perangkat Anda.</string>
+    <string name="share_photo">Bagikan Foto</string>
+    <string name="verify_integrity">Periksa Integritas File</string>
+    <string name="integrity_match">SHA-256 Cocok (Tidak Berubah Secara Lokal)</string>
+    <string name="integrity_failed">Pemeriksaan Integritas Gagal</string>
+    <string name="integrity_disclaimer">Catatan: Hash SHA-256 lokal memeriksa apakah file tersimpan mengalami perubahan di perangkat ini. Hash ini tidak membuktikan secara independen waktu pengambilan, koordinat GPS, atau sertifikasi pihak ketiga.</string>
+
+    <string name="delete_confirm_title">Hapus Foto</string>
+    <string name="delete_batch_confirm">Hapus %1$d foto terpilih secara permanen?</string>
+    <string name="delete">Hapus</string>
+    <string name="cancel">Batal</string>
+    <string name="save">Simpan</string>
+    <string name="edit">Ubah</string>
+    <string name="close">Tutup</string>
+    <string name="back">Kembali</string>
+    <string name="loading">Memuat</string>
+
+    <string name="add_project">Tambah Proyek</string>
+    <string name="projects_empty_title">Belum ada proyek</string>
+    <string name="projects_empty_desc">Buat proyek untuk menerapkan instansi, kegiatan, petugas, dan template default secara otomatis.</string>
+    <string name="project_details">Detail Proyek</string>
+    <string name="project_name">Nama Proyek</string>
+    <string name="context_location">Lokasi Konteks</string>
+    <string name="description">Deskripsi</string>
+    <string name="default_template">Template Default</string>
+    <string name="active_project">Proyek Aktif</string>
+    <string name="set_active">Jadikan Aktif</string>
+
+    <string name="settings_appearance">Tampilan &amp; Bahasa</string>
+    <string name="language">Bahasa</string>
+    <string name="system_default">Ikuti Sistem</string>
+    <string name="theme_mode">Mode Tema</string>
+    <string name="settings_datetime">Tanggal &amp; Waktu</string>
+    <string name="settings_camera_storage">Kamera &amp; Penyimpanan</string>
+    <string name="settings_location_privacy">Lokasi &amp; Privasi</string>
+    <string name="enable_gps">Aktifkan Lokasi GPS</string>
+    <string name="enable_gps_desc">Sematkan koordinat GPS perangkat bila tersedia.</string>
+    <string name="enable_geocoding">Reverse Geocoding &amp; Peta</string>
+    <string name="enable_geocoding_desc">Mengirim koordinat ke Android Geocoder atau OpenStreetMap Nominatim untuk memuat alamat. Matikan untuk mode privasi offline.</string>
+    <string name="enable_network_time">Cek Waktu Jaringan</string>
+    <string name="enable_network_time_desc">Memeriksa header Date HTTPS saat online untuk memperkirakan selisih jam.</string>
+    <string name="settings_backup">Cadangkan &amp; Pulihkan Pengaturan</string>
+    <string name="backup_notice">Cadangan mengekspor preferensi ke file JSON lokal atas persetujuan Anda. Foto tidak pernah diunggah.</string>
+    <string name="backup_settings">Cadangkan JSON</string>
+    <string name="restore_settings">Pulihkan JSON</string>
+    <string name="about_marktive">Tentang Marktive</string>
+    <string name="privacy_and_limitations">Privasi &amp; Batasan Verifikasi</string>
+    <string name="privacy_dialog_body">Marktive menyimpan seluruh foto, proyek, dan database secara lokal di perangkat Anda. Tidak ada iklan, pelacakan, atau login wajib. Saat Reverse Geocoding atau Peta Mini diaktifkan, koordinat dikirim ke Android Geocoder atau OpenStreetMap untuk memuat alamat dan tile peta. Hash SHA-256 lokal mendeteksi perubahan file lokal setelah disimpan dan bukan merupakan sertifikasi pihak ketiga.</string>
+
+    <string name="onboarding_camera_title">Akses Kamera</string>
+    <string name="onboarding_camera_desc">Digunakan untuk mengambil foto resolusi tinggi dengan watermark waktu dan lokasi langsung.</string>
+    <string name="onboarding_location_title">Akses Lokasi</string>
+    <string name="onboarding_location_desc">Digunakan hanya saat aplikasi terbuka untuk menyematkan koordinat GPS dan alamat. Anda tetap bisa mengambil foto meski lokasi ditolak atau offline.</string>
+    <string name="grant_and_continue">Berikan Izin &amp; Mulai</string>
+    <string name="skip_for_now">Lanjutkan Tanpa Izin</string>
+</resources>

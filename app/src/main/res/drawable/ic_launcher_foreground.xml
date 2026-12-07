@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Original geometric M monogram -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,74V34h9.5l14.5,21.5L68.5,34H78v40h-9.2V49.2L56.2,67.5h-4.4L39.2,49.2V74H30z" />
+    <!-- Location pin / timestamp accent badge at top-right of M -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M74,24c-5.5,0 -10,4.5 -10,10c0,7.2 10,17 10,17s10,-9.8 10,-17C84,28.5 79.5,24 74,24z" />
+    <!-- Clock/timestamp amber core -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M74,30a4,4 0 1,0 0,8a4,4 0 1,0 0,-8z" />
+</vector>

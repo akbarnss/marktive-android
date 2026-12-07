@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Marktive</string>
+    <string name="nav_camera">Camera</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="gps_searching">GPS Searching</string>
+    <string name="gps_denied">GPS Denied</string>
+    <string name="gps_disabled">GPS Off</string>
+    <string name="gps_unavailable">GPS Unavailable</string>
+    <string name="refresh_location">Refresh Location</string>
+
+    <string name="cd_flash">Flash mode</string>
+    <string name="cd_grid">Camera grid</string>
+    <string name="cd_timer">Shutter timer</string>
+    <string name="cd_minimap">Toggle mini map</string>
+    <string name="cd_switch_camera">Switch camera</string>
+
+    <string name="camera_permission_needed">Camera permission is required to take timestamped photos.</string>
+    <string name="grant_permissions">Grant Permissions</string>
+    <string name="edit_watermark">Edit Watermark</string>
+    <string name="import_photo">Import Photo</string>
+    <string name="import_photo_title">Import and Watermark Photo</string>
+    <string name="import_photo_notice">The original file is preserved. The watermarked output is saved as a new file labeled Imported Photo.</string>
+    <string name="apply_watermark">Apply Watermark</string>
+
+    <string name="watermark_editor">Watermark Editor</string>
+    <string name="drag_watermark_hint">Drag the watermark box above to reposition it.</string>
+    <string name="template_name">Template Name</string>
+    <string name="organization_name">Organization</string>
+    <string name="activity_title">Activity Title</string>
+    <string name="officer_name">Officer Name</string>
+    <string name="notes">Notes</string>
+    <string name="upload_logo">Upload PNG Logo</string>
+    <string name="remove_logo">Remove Logo</string>
+    <string name="duplicate_template">Duplicate Template</string>
+    <string name="reset_default">Reset Default</string>
+    <string name="save_and_apply">Save and Apply</string>
+
+    <string name="search_photos_hint">Search activity, address, notes, or file name</string>
+    <string name="filter_all">All</string>
+    <string name="filter_captured">Captured</string>
+    <string name="filter_imported">Imported</string>
+    <string name="clear_selection">Clear selection</string>
+    <string name="export_pdf">Export PDF</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="export_zip">Export ZIP</string>
+    <string name="toggle_view">Toggle grid or list view</string>
+    <string name="gallery_empty_title">No documented photos yet</string>
+    <string name="gallery_empty_desc">Capture a photo in the Camera tab or import one from your device.</string>
+    <string name="share_photo">Share Photo</string>
+    <string name="verify_integrity">Verify File Integrity</string>
+    <string name="integrity_match">SHA-256 Match (Unmodified Locally)</string>
+    <string name="integrity_failed">Integrity Check Failed</string>
+    <string name="integrity_disclaimer">Note: A local SHA-256 hash checks whether the saved file changed on this device. It does not independently prove capture time, GPS coordinates, or third-party certification.</string>
+
+    <string name="delete_confirm_title">Delete Photo</string>
+    <string name="delete_batch_confirm">Delete %1$d selected photos permanently?</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="edit">Edit</string>
+    <string name="close">Close</string>
+    <string name="back">Back</string>
+    <string name="loading">Loading</string>
+
+    <string name="add_project">Add Project</string>
+    <string name="projects_empty_title">No projects yet</string>
+    <string name="projects_empty_desc">Create a project to automatically apply organization, activity, officer, and template defaults.</string>
+    <string name="project_details">Project Details</string>
+    <string name="project_name">Project Name</string>
+    <string name="context_location">Context Location</string>
+    <string name="description">Description</string>
+    <string name="default_template">Default Template</string>
+    <string name="active_project">Active Project</string>
+    <string name="set_active">Set Active</string>
+
+    <string name="settings_appearance">Appearance &amp; Language</string>
+    <string name="language">Language</string>
+    <string name="system_default">System Default</string>
+    <string name="theme_mode">Theme Mode</string>
+    <string name="settings_datetime">Date &amp; Time</string>
+    <string name="settings_camera_storage">Camera &amp; Storage</string>
+    <string name="settings_location_privacy">Location &amp; Privacy</string>
+    <string name="enable_gps">Enable GPS Location</string>
+    <string name="enable_gps_desc">Attach device GPS coordinates when available.</string>
+    <string name="enable_geocoding">Reverse Geocoding &amp; Map Tiles</string>
+    <string name="enable_geocoding_desc">Sends coordinates to Android Geocoder or OpenStreetMap Nominatim to resolve street addresses. Disable for strict offline privacy.</string>
+    <string name="enable_network_time">Network Time Check</string>
+    <string name="enable_network_time_desc">Checks HTTPS Date header when online to estimate clock offset.</string>
+    <string name="settings_backup">Settings Backup &amp; Restore</string>
+    <string name="backup_notice">Backups export preferences as a local JSON file with your consent. Photos are never uploaded.</string>
+    <string name="backup_settings">Backup JSON</string>
+    <string name="restore_settings">Restore JSON</string>
+    <string name="about_marktive">About Marktive</string>
+    <string name="privacy_and_limitations">Privacy &amp; Verification Limits</string>
+    <string name="privacy_dialog_body">Marktive stores all photos, projects, and databases locally on your device. No ads, tracking, or account login exist. When Reverse Geocoding or Mini Map is enabled, coordinates are sent to Android Geocoder or OpenStreetMap services to load addresses and map tiles. Local SHA-256 hashes detect local file modification after capture and do not constitute third-party certification.</string>
+
+    <string name="onboarding_camera_title">Camera Access</string>
+    <string name="onboarding_camera_desc">Used to capture high-resolution photos with live timestamp and location watermarks.</string>
+    <string name="onboarding_location_title">Location Access</string>
+    <string name="onboarding_location_desc">Used only while the app is open to attach GPS coordinates and optional street addresses. You can capture photos even if location is denied or offline.</string>
+    <string name="grant_and_continue">Grant Permissions &amp; Start</string>
+    <string name="skip_for_now">Continue Without Permissions</string>
+</resources>
