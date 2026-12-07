@@ -27,14 +27,16 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
-          validate-wrappers: true
-
-      - name: Grant execute permission for gradlew
-        if: runner.os != 'Windows'
-        run: chmod +x gradlew
+          gradle-version: '8.11.1'
 
       - name: Run unit tests, lint, and debug APK build
-        run: ./gradlew :app:testDebugUnitTest :app:lintDebug :app:assembleDebug
+        run: |
+          if [ -f "./gradlew" ] && [ -f "gradle/wrapper/gradle-wrapper.jar" ]; then
+            chmod +x gradlew
+            ./gradlew :app:testDebugUnitTest :app:lintDebug :app:assembleDebug
+          else
+            gradle :app:testDebugUnitTest :app:lintDebug :app:assembleDebug
+          fi
 
       - name: Rename debug APK artifact
         run: cp app/build/outputs/apk/debug/app-debug.apk Marktive-v1.0.0-debug.apk
@@ -63,6 +65,8 @@ jobs:
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.11.1'
 
       - name: Check signing secrets availability
         id: check_secrets
@@ -88,7 +92,12 @@ jobs:
         run: |
           echo "$KEYSTORE_BASE64" | base64 --decode > release.keystore
           export KEYSTORE_PATH="$PWD/release.keystore"
-          ./gradlew :app:assembleRelease
+          if [ -f "./gradlew" ] && [ -f "gradle/wrapper/gradle-wrapper.jar" ]; then
+            chmod +x gradlew
+            ./gradlew :app:assembleRelease
+          else
+            gradle :app:assembleRelease
+          fi
           cp app/build/outputs/apk/release/app-release.apk Marktive-v1.0.0.apk
           sha256sum Marktive-v1.0.0.apk > Marktive-v1.0.0.apk.sha256
           rm -f release.keystore
