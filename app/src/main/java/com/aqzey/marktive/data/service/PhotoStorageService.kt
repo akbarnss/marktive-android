@@ -126,7 +126,11 @@ class PhotoStorageService(private val context: Context) {
             context.contentResolver.openInputStream(sourceUri)?.use { stream ->
                 val exif = ExifInterface(stream)
                 exifOrientation = exif.getAttributeInt(ExifInterface.TAG_ORIENTATION, ExifInterface.ORIENTATION_NORMAL)
-                exif.dateTimeOriginal?.let { exifUtcMillis = it }
+                exif.getAttribute(ExifInterface.TAG_DATETIME_ORIGINAL)?.let { rawDate ->
+                    runCatching {
+                        SimpleDateFormat("yyyy:MM:dd HH:mm:ss", Locale.US).parse(rawDate)?.time
+                    }.getOrNull()?.let { exifUtcMillis = it }
+                }
                 exif.latLong?.let {
                     exifLat = it[0]
                     exifLon = it[1]
